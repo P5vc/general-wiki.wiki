@@ -4,6 +4,7 @@
 
 ## [Technologies](Technologies)
 
+- ### [Heads](Heads)
 - ### [Nitrokey](Nitrokey)
 - ### [Qubes OS](Qubes-OS)
   + #### [Custom Configuration](Custom-Qubes-OS-Configuration)
