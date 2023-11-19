@@ -4,6 +4,7 @@ Below you will find a comprehensive, organized list with links to all technologi
 
 - ### [Heads](Heads)
   + #### [Troubleshooting](Troubleshooting-Heads)
+    * ##### [USB Boot Fails (Due to Hybrid ISO Format)](USB-Boot-Fails-%28Due-to-Hybrid-ISO-Format%29)
 - ### [Nitrokey](Nitrokey)
 - ### [Qubes OS](Qubes-OS)
   + #### [Custom Configuration](Custom-Qubes-OS-Configuration)
