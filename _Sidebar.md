@@ -1,11 +1,11 @@
-# Table of Contents
+## Table of Contents
 
-## [Home](Home)
+### [Home](Home)
 
-## [Technologies](Technologies)
+### [Technologies](Technologies)
 
-- ### [Heads](Heads)
-  + #### [Troubleshooting](Troubleshooting-Heads)
-- ### [Nitrokey](Nitrokey)
-- ### [Qubes OS](Qubes-OS)
-  + #### [Custom Configuration](Custom-Qubes-OS-Configuration)
+- **[Heads](Heads)**
+  + [Troubleshooting](Troubleshooting-Heads)
+- **[Nitrokey](Nitrokey)**
+- **[Qubes OS](Qubes-OS)**
+  + [Custom Configuration](Custom-Qubes-OS-Configuration)
