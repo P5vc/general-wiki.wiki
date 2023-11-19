@@ -11,3 +11,6 @@
 - [Source Code](https://github.com/linuxboot/heads)
 
 ## Wiki Pages
+
+- ### [Troubleshooting](Troubleshooting-Heads)
+  - #### [USB Boot Fails (Due to Hybrid ISO Format)](USB-Boot-Fails-%28Due-to-Hybrid-ISO-Format%29)
