@@ -11,3 +11,5 @@
 - [Source Code](https://github.com/QubesOS)
 
 ## Wiki Pages
+
+- ### [Custom Configuration](Custom-Qubes-OS-Configuration)
