@@ -6,7 +6,7 @@ The Priveasy General Wiki offers a diverse collection of documentation, guides, 
 
 ## Technologies
 
-*Please select a technology from the list below to view all of its subsections and related articles.*
+*Select a technology from the list below to view all of its related wiki pages.*
 
 - ### [Nitrokey](Nitrokey)
 - ### [Qubes OS](Qubes-OS)
